@@ -19,7 +19,7 @@ This is a React application that allows users to view, add, filter, and search p
 
 1. Clone the repository
 
-git clone https://github.com/danielleshokrian/project-showcase-app.git
+git clone https://github.com/danielleshokrian/project-showcase.git
 cd project-showcase-app
 
 2. Install dependencies
